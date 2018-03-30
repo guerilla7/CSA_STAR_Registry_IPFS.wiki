@@ -25,9 +25,10 @@ IPFS stands for InterPlanetary File Transfer Protocol.  A peer-to-peer hypermedi
 
 View the first five entries I added on my IPFS server using the following URL:
 
-https://gateway.ipfs.io/ipfs/<file-hash>
+https://gateway.ipfs.io/ipfs/"file-hash"
 
-Replace <file-hash> with the following:
+Replace "file-hash" with the following:
+
 QmPRrT5HW1JKvPjgrjCg2LDsJvMx6e43NAnt5zfq7AXJbF
 QmZgx1sCWarMySYDb4tHcXjUmqrxKQFCW2qikQwgibuJ61
 QmP9eSk6dMDMd9PSBjer2DBtZCMmDEWABacqXPieHmJ2JL
