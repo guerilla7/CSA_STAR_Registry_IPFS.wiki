@@ -17,7 +17,7 @@ I plan to grab all the names of the Cloud Service Providers (CSPs) that register
 
 So I can use it as data source for my test IPFS Node server.
 
-### WTF is IPFS?
+### What is IPFS?
 
 IPFS stands for InterPlanetary File Transfer Protocol.  A peer-to-peer hypermedia protocol to make the web faster, safer, and more open. Go learn it now here: [IPFS](https://ipfs.io/)
 
